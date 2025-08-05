@@ -1,0 +1,5 @@
+## Big O Complexity
+* Linear time = O(n)
+* Constant time = O(1) or O(k)
+* Quadratic time = O(n^2)
+

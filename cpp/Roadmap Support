@@ -1,0 +1,101 @@
+**DSA Roadmap**
+
+## 🚀 **DSA Roadmap for Interviews (in C++)**
+
+---
+
+### ✅ **Phase 1: Basics Refresher (1 week)**
+- **Topics:**
+  - Time & Space Complexity (Big O Notation)
+  - Basic syntax, STL (vectors, sets, maps, stacks, queues)
+- **Mini Project:** CLI Calculator with stacks (undo/redo support)
+
+---
+
+### 🔢 **Phase 2: Arrays & Strings (1.5–2 weeks)**
+- **Key Topics:**
+  - Sliding Window, Two Pointers, Prefix Sum
+  - Kadane’s Algo, Binary Search on arrays
+- **Practice:**
+  - Leetcode, GFG, InterviewBit (Easy–Medium)
+- **Mini Project:** Array Visualizer Tool (e.g., animated sorting or binary search)
+
+---
+
+### 🧱 **Phase 3: Linked Lists (1 week)**
+- **Key Topics:**
+  - Singly, Doubly, Circular
+  - Floyd’s Cycle Detection
+  - Reversal, Merge Sort, K Reverse
+- **Mini Project:** Music Playlist Navigator (next, prev, loop)
+
+---
+
+### 🧮 **Phase 4: Stacks & Queues (1 week)**
+- **Key Topics:**
+  - Stack, Queue, Deque
+  - Monotonic Stack/Queue
+  - Next Greater Element, Sliding Window Maximum
+- **Mini Project:** Undo-Redo System or Browser History
+
+---
+
+### 🌲 **Phase 5: Trees & BST (2 weeks)**
+- **Key Topics:**
+  - Traversals (Inorder, Preorder, Postorder)
+  - DFS, BFS, Height, Diameter, Balanced Tree
+  - BST: Insertion, Deletion, Kth Smallest, Floor/Ceil
+- **Mini Project:** File Explorer Tree View or BST Visualizer
+
+---
+
+### 🔗 **Phase 6: Recursion & Backtracking (1 week)**
+- **Key Topics:**
+  - Subsets, Permutations, N-Queens, Sudoku Solver
+- **Mini Project:** Sudoku Solver or Maze Path Finder
+
+---
+
+### 🧭 **Phase 7: Graphs (2 weeks)**
+- **Key Topics:**
+  - DFS, BFS, Connected Components
+  - Dijkstra’s, Kruskal’s, Prim’s, Topological Sort
+  - Union-Find, Cycle Detection
+- **Mini Project:** Shortest Path Visualizer / Map Simulation
+
+---
+
+### 🔗 **Phase 8: Heaps, Tries, Hashmaps (1 week)**
+- **Key Topics:**
+  - Priority Queue, Min/Max Heap
+  - Trie: Insert/Search, Word Suggestions
+  - Hashing: Frequency, Group Anagrams, Subarray Sums
+- **Mini Project:** Autocomplete System using Trie
+
+---
+
+### 🧠 **Phase 9: Dynamic Programming (2 weeks)**
+- **Key Topics:**
+  - 1D & 2D DP: Fibonacci, Knapsack, LIS, LCS
+  - DP on Trees, DP on Grids, Memoization vs Tabulation
+- **Mini Project:** Game Strategy Solver (e.g., Minimax with DP)
+
+---
+
+### 💼 **Phase 10: Mock Interviews & Problem Solving (2–3 weeks)**
+- **Tasks:**
+  - Daily 2–3 Leetcode Medium/Hard problems
+  - Mock interviews (use platforms like Pramp, Interviewing.io)
+  - Revise patterns (sliding window, greedy, divide & conquer)
+- **Bonus:** Build a personal DSA tracker dashboard (Python or C++ + SQLite/CSV)
+
+---
+
+## 📚 Resources:
+- **Platform:** Leetcode, Codeforces, GFG
+- **Book:** "DSA Made Easy" by Narasimha Karumanchi
+- **C++ STL Guide:** [cppreference.com](https://en.cppreference.com/)
+
+---
+
+Want me to generate a **week-by-week schedule** from this roadmap for you to follow daily?
